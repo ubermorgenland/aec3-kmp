@@ -1,0 +1,26 @@
+<variant
+    name="debug"
+    package="land.ubermorgen.aec3"
+    minSdkVersion="21"
+    targetSdkVersion="21"
+    debuggable="true"
+    mergedManifest="build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml"
+    partialResultsDir="build/intermediates/unit_test_lint_partial_results/debug/lintAnalyzeDebugUnitTest/out"
+    desugaredMethodsFiles="/home/rm/.gradle/caches/8.9/transforms/ff73af70d0b159ed2005a07b9a6b7083/transformed/D8BackportedDesugaredMethods.txt">
+  <buildFeatures
+      namespacing="REQUIRED"/>
+  <sourceProviders>
+  </sourceProviders>
+  <testSourceProviders>
+    <sourceProvider
+        manifests="src/androidUnitTest/AndroidManifest.xml"
+        javaDirectories="src/test/java:src/testDebug/java:src/androidUnitTest/kotlin:src/test/kotlin:src/androidUnitTestDebug/kotlin:src/testDebug/kotlin"
+        assetsDirectories="src/test/assets:src/androidUnitTest/assets:src/testDebug/assets:src/androidUnitTestDebug/assets"
+        unitTest="true"/>
+  </testSourceProviders>
+  <testFixturesSourceProviders>
+  </testFixturesSourceProviders>
+  <artifact
+      type="UNIT_TEST">
+  </artifact>
+</variant>

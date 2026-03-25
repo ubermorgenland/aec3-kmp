@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="land.ubermorgen.aec3.aec3.fft.Aec3FftTest" tests="9" skipped="0" failures="0" errors="0" timestamp="2026-03-24T20:01:41" hostname="lab" time="0.032">
+  <properties/>
+  <testcase name="fftMatchesReferenceCasesImpulse[jvm]" classname="land.ubermorgen.aec3.aec3.fft.Aec3FftTest" time="0.009"/>
+  <testcase name="ifftMatchesReferenceCasesDcSpectrum[jvm]" classname="land.ubermorgen.aec3.aec3.fft.Aec3FftTest" time="0.001"/>
+  <testcase name="fftMatchesReferenceCasesZeroInput[jvm]" classname="land.ubermorgen.aec3.aec3.fft.Aec3FftTest" time="0.0"/>
+  <testcase name="fftMatchesReferenceCasesAllOnes[jvm]" classname="land.ubermorgen.aec3.aec3.fft.Aec3FftTest" time="0.002"/>
+  <testcase name="ifftMatchesReferenceCasesZeroSpectrum[jvm]" classname="land.ubermorgen.aec3.aec3.fft.Aec3FftTest" time="0.001"/>
+  <testcase name="zeroPaddedFftMatchesReferenceBehavior[jvm]" classname="land.ubermorgen.aec3.aec3.fft.Aec3FftTest" time="0.01"/>
+  <testcase name="ifftMatchesReferenceCasesAllOnesSpectrum[jvm]" classname="land.ubermorgen.aec3.aec3.fft.Aec3FftTest" time="0.0"/>
+  <testcase name="fftAndIfftRoundtripScalesLikeReference[jvm]" classname="land.ubermorgen.aec3.aec3.fft.Aec3FftTest" time="0.004"/>
+  <testcase name="paddedFftMatchesReferenceBehavior[jvm]" classname="land.ubermorgen.aec3.aec3.fft.Aec3FftTest" time="0.004"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
