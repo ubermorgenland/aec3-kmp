@@ -1,8 +1,0 @@
-land.ubermorgen.aec3-pngs-0 /home/rm/IdeaProjects/aec3-kmp/build/generated/res/pngs/release
-land.ubermorgen.aec3-resValues-1 /home/rm/IdeaProjects/aec3-kmp/build/generated/res/resValues/release
-land.ubermorgen.aec3-mergeReleaseResources-2 /home/rm/IdeaProjects/aec3-kmp/build/intermediates/incremental/release/mergeReleaseResources/merged.dir
-land.ubermorgen.aec3-mergeReleaseResources-3 /home/rm/IdeaProjects/aec3-kmp/build/intermediates/incremental/release/mergeReleaseResources/stripped.dir
-land.ubermorgen.aec3-release-4 /home/rm/IdeaProjects/aec3-kmp/build/intermediates/merged_res/release/mergeReleaseResources
-land.ubermorgen.aec3-androidMain-5 /home/rm/IdeaProjects/aec3-kmp/src/androidMain/res
-land.ubermorgen.aec3-main-6 /home/rm/IdeaProjects/aec3-kmp/src/main/res
-land.ubermorgen.aec3-release-7 /home/rm/IdeaProjects/aec3-kmp/src/release/res
